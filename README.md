@@ -11,3 +11,7 @@ A simple Java console application for managing tasks.
 
 - Java
 - Maven
+
+## Project status
+
+The project is under development.
